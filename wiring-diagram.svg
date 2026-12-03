@@ -1,0 +1,328 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 980" width="1400" height="980" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1400" height="980" fill="#f8fafc"/>
+  <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+    <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#e2e8f0" stroke-width="0.6"/>
+  </pattern>
+  <rect width="1400" height="980" fill="url(#grid)"/>
+
+  <!-- Title Banner -->
+  <rect x="30" y="20" width="1340" height="72" rx="12" fill="#0f172a" filter="url(#shadow)"/>
+  <text x="56" y="54" fill="#ffffff" font-size="24" font-weight="700">JoyMote — Wiring Diagram (Arduino Nano ESP32 · ABX00083)</text>
+  <text x="56" y="78" fill="#94a3b8" font-size="14">Samsung Smart TV Arcade Controller · Bluetooth BLE HID + 38 kHz IR Blaster · Top View (USB-C at Top)</text>
+
+  <!-- Warning Pill -->
+  <rect x="970" y="34" width="380" height="44" rx="8" fill="#7f1d1d" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="1160" y="53" fill="#fecaca" font-size="12" font-weight="700" text-anchor="middle">⚠ 3.3V GPIO LOGIC ONLY</text>
+  <text x="1160" y="70" fill="#fca5a5" font-size="11" text-anchor="middle">Connect +5V Button LEDs &amp; IR LED ONLY to VBUS, never GPIOs!</text>
+
+  <!-- ===================================================================== -->
+  <!-- CENTER: ARDUINO NANO ESP32 BOARD (Physical 15x2 pinout, USB-C at top) -->
+  <!-- Board rect: x=530..830 (w=300, center=680), y=145..800 (h=655)        -->
+  <!-- Pin row y-coords: y = 215 + i * 38 for i = 0..14 (215 to 747)         -->
+  <!-- ===================================================================== -->
+  <g filter="url(#shadow)">
+    <!-- PCB Body -->
+    <rect x="530" y="145" width="300" height="655" rx="14" fill="#0d6e6e" stroke="#084c4c" stroke-width="3"/>
+    <!-- USB-C Port -->
+    <rect x="635" y="124" width="90" height="36" rx="6" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+    <rect x="647" y="132" width="66" height="14" rx="4" fill="#334155"/>
+    <text x="680" y="116" fill="#334155" font-size="12" font-weight="700" text-anchor="middle">USB-C (5V Power)</text>
+
+    <!-- u-blox NORA-W106 ESP32-S3 Module -->
+    <rect x="625" y="325" width="110" height="150" rx="6" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+    <rect x="625" y="325" width="110" height="30" rx="4" fill="#1e293b"/>
+    <text x="680" y="344" fill="#94a3b8" font-size="9.5" font-weight="600" text-anchor="middle">2.4 GHz ANTENNA</text>
+    <text x="680" y="388" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">ESP32-S3</text>
+    <text x="680" y="405" fill="#475569" font-size="10" text-anchor="middle">NORA-W106</text>
+    <text x="680" y="429" fill="#0f172a" font-size="11" font-weight="600" text-anchor="middle">Arduino Nano</text>
+    <text x="680" y="445" fill="#0f172a" font-size="11" font-weight="600" text-anchor="middle">ESP32</text>
+    <text x="680" y="463" fill="#64748b" font-size="10" text-anchor="middle">ABX00083</text>
+
+    <!-- Onboard Status LED indicator near D13 -->
+    <circle cx="622" cy="215" r="7" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+    <text x="635" y="219" fill="#fef08a" font-size="10.5" font-weight="600">Status LED (D13)</text>
+
+    <!-- Reset Button -->
+    <rect x="662" y="555" width="36" height="28" rx="4" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+    <circle cx="680" cy="569" r="7" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+    <text x="680" y="598" fill="#cbd5e1" font-size="10" font-weight="600" text-anchor="middle">RESET</text>
+  </g>
+
+  <!-- LEFT HEADER PINS (JP1: x=548, labels inside at x=563) -->
+  <g font-size="12" font-weight="700">
+    <circle cx="548" cy="215" r="7" fill="#facc15" stroke="#1e293b" stroke-width="1.5"/><text x="563" y="219" fill="#fef08a">D13</text>
+    <circle cx="548" cy="253" r="7" fill="#94a3b8" stroke="#1e293b" stroke-width="1.5"/><text x="563" y="257" fill="#cbd5e1">3V3</text>
+    <circle cx="548" cy="291" r="7" fill="#94a3b8" stroke="#1e293b" stroke-width="1.5"/><text x="563" y="295" fill="#94a3b8">B0</text>
+    <circle cx="548" cy="329" r="7" fill="#a855f7" stroke="#1e293b" stroke-width="1.5"/><text x="563" y="333" fill="#ffffff">A0</text>
+    <circle cx="548" cy="367" r="7" fill="#06b6d4" stroke="#1e293b" stroke-width="1.5"/><text x="563" y="371" fill="#ffffff">A1</text>
+    <circle cx="548" cy="405" r="7" fill="#64748b" stroke="#1e293b" stroke-width="1.5"/><text x="563" y="409" fill="#94a3b8">A2</text>
+    <circle cx="548" cy="443" r="7" fill="#06b6d4" stroke="#1e293b" stroke-width="1.5"/><text x="563" y="447" fill="#ffffff">A3</text>
+    <circle cx="548" cy="481" r="7" fill="#64748b" stroke="#1e293b" stroke-width="1.5"/><text x="563" y="485" fill="#94a3b8">A4</text>
+    <circle cx="548" cy="519" r="7" fill="#64748b" stroke="#1e293b" stroke-width="1.5"/><text x="563" y="523" fill="#94a3b8">A5</text>
+    <circle cx="548" cy="557" r="7" fill="#06b6d4" stroke="#1e293b" stroke-width="1.5"/><text x="563" y="561" fill="#ffffff">A6</text>
+    <circle cx="548" cy="595" r="7" fill="#64748b" stroke="#1e293b" stroke-width="1.5"/><text x="563" y="599" fill="#94a3b8">A7</text>
+    <circle cx="548" cy="633" r="7" fill="#ef4444" stroke="#1e293b" stroke-width="1.5"/><text x="563" y="637" fill="#fecaca">VBUS</text>
+    <circle cx="548" cy="671" r="7" fill="#64748b" stroke="#1e293b" stroke-width="1.5"/><text x="563" y="675" fill="#94a3b8">B1</text>
+    <circle cx="548" cy="709" r="7" fill="#1e293b" stroke="#ffffff" stroke-width="1.5"/><text x="563" y="713" fill="#ffffff">GND</text>
+    <circle cx="548" cy="747" r="7" fill="#64748b" stroke="#1e293b" stroke-width="1.5"/><text x="563" y="751" fill="#94a3b8">VIN</text>
+  </g>
+
+  <!-- RIGHT HEADER PINS (JP2: x=812, labels inside at x=797 text-anchor="end") -->
+  <g font-size="12" font-weight="700" text-anchor="end">
+    <circle cx="812" cy="215" r="7" fill="#3b82f6" stroke="#1e293b" stroke-width="1.5"/><text x="797" y="219" fill="#ffffff">D12</text>
+    <circle cx="812" cy="253" r="7" fill="#3b82f6" stroke="#1e293b" stroke-width="1.5"/><text x="797" y="257" fill="#ffffff">D11</text>
+    <circle cx="812" cy="291" r="7" fill="#3b82f6" stroke="#1e293b" stroke-width="1.5"/><text x="797" y="295" fill="#ffffff">D10</text>
+    <circle cx="812" cy="329" r="7" fill="#3b82f6" stroke="#1e293b" stroke-width="1.5"/><text x="797" y="333" fill="#ffffff">D9</text>
+    <circle cx="812" cy="367" r="7" fill="#3b82f6" stroke="#1e293b" stroke-width="1.5"/><text x="797" y="371" fill="#ffffff">D8</text>
+    <circle cx="812" cy="405" r="7" fill="#3b82f6" stroke="#1e293b" stroke-width="1.5"/><text x="797" y="409" fill="#ffffff">D7</text>
+    <circle cx="812" cy="443" r="7" fill="#10b981" stroke="#1e293b" stroke-width="1.5"/><text x="797" y="447" fill="#ffffff">D6</text>
+    <circle cx="812" cy="481" r="7" fill="#10b981" stroke="#1e293b" stroke-width="1.5"/><text x="797" y="485" fill="#ffffff">D5</text>
+    <circle cx="812" cy="519" r="7" fill="#10b981" stroke="#1e293b" stroke-width="1.5"/><text x="797" y="523" fill="#ffffff">D4</text>
+    <circle cx="812" cy="557" r="7" fill="#10b981" stroke="#1e293b" stroke-width="1.5"/><text x="797" y="561" fill="#ffffff">D3</text>
+    <circle cx="812" cy="595" r="7" fill="#f97316" stroke="#1e293b" stroke-width="1.5"/><text x="797" y="599" fill="#ffffff">D2</text>
+    <circle cx="812" cy="633" r="7" fill="#1e293b" stroke="#ffffff" stroke-width="1.5"/><text x="797" y="637" fill="#ffffff">GND</text>
+    <circle cx="812" cy="671" r="7" fill="#64748b" stroke="#1e293b" stroke-width="1.5"/><text x="797" y="675" fill="#94a3b8">RST</text>
+    <circle cx="812" cy="709" r="7" fill="#64748b" stroke="#1e293b" stroke-width="1.5"/><text x="797" y="713" fill="#94a3b8">D0</text>
+    <circle cx="812" cy="747" r="7" fill="#64748b" stroke="#1e293b" stroke-width="1.5"/><text x="797" y="751" fill="#94a3b8">D1</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- RIGHT TOP: 6 ARCADE BUTTONS (D12..D7)                                 -->
+  <!-- ===================================================================== -->
+  <g filter="url(#shadow)">
+    <rect x="945" y="135" width="425" height="292" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="2"/>
+    <rect x="945" y="135" width="425" height="36" rx="10" fill="#2563eb"/>
+    <text x="965" y="159" fill="#ffffff" font-size="14" font-weight="700">6× Hikig Arcade Buttons (3-Pin LED)</text>
+  </g>
+
+  <text x="1044" y="191" fill="#64748b" font-size="11" font-style="italic">Mode A  /  Mode B</text>
+
+  <g font-size="12">
+    <!-- Button 6 (D12 -> y=215) -->
+    <path d="M 819 215 L 964 215" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+    <circle cx="976" cy="215" r="11" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="976" y="219" fill="#1e40af" font-size="11" font-weight="700" text-anchor="middle">6</text>
+    <text x="996" y="219" fill="#0f172a" font-weight="700">BTN 6</text>
+    <text x="1044" y="219" fill="#475569">Mute (IR)  /  Source (IR)</text>
+
+    <!-- Button 5 (D11 -> y=253) -->
+    <path d="M 819 253 L 964 253" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+    <circle cx="976" cy="253" r="11" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="976" y="257" fill="#1e40af" font-size="11" font-weight="700" text-anchor="middle">5</text>
+    <text x="996" y="257" fill="#0f172a" font-weight="700">BTN 5</text>
+    <text x="1044" y="257" fill="#475569">Power (IR)  /  Power (IR)</text>
+
+    <!-- Button 4 (D10 -> y=291) -->
+    <path d="M 819 291 L 964 291" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+    <circle cx="976" cy="291" r="11" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="976" y="295" fill="#1e40af" font-size="11" font-weight="700" text-anchor="middle">4</text>
+    <text x="996" y="295" fill="#0f172a" font-weight="700">BTN 4</text>
+    <text x="1044" y="295" fill="#475569">Pause (IR)  /  Vol Up (IR)</text>
+
+    <!-- Button 3 (D9 -> y=329) -->
+    <path d="M 819 329 L 964 329" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+    <circle cx="976" cy="329" r="11" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="976" y="333" fill="#1e40af" font-size="11" font-weight="700" text-anchor="middle">3</text>
+    <text x="996" y="333" fill="#0f172a" font-weight="700">BTN 3</text>
+    <text x="1044" y="333" fill="#475569">Home (IR)  /  Fast-Fwd (IR)</text>
+
+    <!-- Button 2 (D8 -> y=367) -->
+    <path d="M 819 367 L 964 367" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+    <circle cx="976" cy="367" r="11" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="976" y="371" fill="#1e40af" font-size="11" font-weight="700" text-anchor="middle">2</text>
+    <text x="996" y="371" fill="#0f172a" font-weight="700">BTN 2</text>
+    <text x="1044" y="371" fill="#475569">Back (BLE)  /  Rewind (IR)</text>
+
+    <!-- Button 1 (D7 -> y=405) -->
+    <path d="M 819 405 L 964 405" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+    <circle cx="976" cy="405" r="11" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="976" y="409" fill="#1e40af" font-size="11" font-weight="700" text-anchor="middle">1</text>
+    <text x="996" y="409" fill="#0f172a" font-weight="700">BTN 1</text>
+    <text x="1044" y="409" fill="#475569">Enter / OK (BLE)  /  Play (IR)</text>
+  </g>
+
+  <!-- Button 3-Pin Plug Legend -->
+  <rect x="1242" y="198" width="118" height="214" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="1301" y="219" fill="#0f172a" font-size="11" font-weight="700" text-anchor="middle">Each 3-Pin Plug:</text>
+  <text x="1252" y="244" fill="#2563eb" font-size="11" font-weight="700">• K1 / S</text>
+  <text x="1260" y="259" fill="#475569" font-size="10">→ Nano D7–D12</text>
+  <text x="1252" y="286" fill="#0f172a" font-size="11" font-weight="700">• GND (-)</text>
+  <text x="1260" y="301" fill="#475569" font-size="10">→ Tie all to GND</text>
+  <text x="1252" y="328" fill="#dc2626" font-size="11" font-weight="700">• +5V (+)</text>
+  <text x="1260" y="343" fill="#475569" font-size="10">→ Opt: VBUS</text>
+  <text x="1260" y="357" fill="#475569" font-size="10">(lights LEDs on</text>
+  <text x="1260" y="371" fill="#475569" font-size="10">USB-C power)</text>
+
+  <!-- ===================================================================== -->
+  <!-- RIGHT MIDDLE: 5-PIN ARCADE JOYSTICK (D6..D3 + GND)                    -->
+  <!-- ===================================================================== -->
+  <g filter="url(#shadow)">
+    <rect x="945" y="438" width="425" height="175" rx="12" fill="#ffffff" stroke="#10b981" stroke-width="2"/>
+    <rect x="945" y="438" width="425" height="34" rx="10" fill="#059669"/>
+    <text x="965" y="460" fill="#ffffff" font-size="14" font-weight="700">5-Pin Hikig Arcade Joystick (BLE Arrows)</text>
+  </g>
+
+  <!-- Joystick wires -->
+  <g fill="none" stroke-width="2.5">
+    <path d="M 819 443 L 865 443 L 865 492 L 965 492" stroke="#059669"/>
+    <path d="M 819 481 L 880 481 L 880 516 L 965 516" stroke="#10b981"/>
+    <path d="M 819 519 L 895 519 L 895 540 L 965 540" stroke="#059669"/>
+    <path d="M 819 557 L 910 557 L 910 564 L 965 564" stroke="#10b981"/>
+    <!-- GND from Right GND (y=633) up to Joystick GND (y=588) -->
+    <path d="M 819 633 L 925 633 L 925 588 L 965 588" stroke="#1e293b"/>
+    <circle cx="925" cy="633" r="4" fill="#1e293b"/>
+  </g>
+
+  <g font-size="12">
+    <text x="975" y="496" fill="#065f46" font-weight="700">RIGHT</text><text x="1040" y="496" fill="#475569">← D6 (GPIO 9)</text>
+    <text x="975" y="520" fill="#065f46" font-weight="700">LEFT</text><text x="1040" y="520" fill="#475569">← D5 (GPIO 8)</text>
+    <text x="975" y="544" fill="#065f46" font-weight="700">DOWN</text><text x="1040" y="544" fill="#475569">← D4 (GPIO 7)</text>
+    <text x="975" y="568" fill="#065f46" font-weight="700">UP</text><text x="1040" y="568" fill="#475569">← D3 (GPIO 6)</text>
+    <text x="975" y="592" fill="#0f172a" font-weight="700">GND</text><text x="1040" y="592" fill="#475569">← Common GND</text>
+  </g>
+
+  <!-- Joystick Icon -->
+  <g transform="translate(1285, 540)">
+    <rect x="-42" y="-42" width="84" height="84" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="24" fill="#334155"/>
+    <circle cx="0" cy="0" r="14" fill="#ef4444" stroke="#991b1b" stroke-width="2"/>
+    <circle cx="-4" cy="-4" r="4" fill="#fca5a5"/>
+    <text x="0" y="-28" fill="#64748b" font-size="9" font-weight="700" text-anchor="middle">▲</text>
+    <text x="0" y="36" fill="#64748b" font-size="9" font-weight="700" text-anchor="middle">▼</text>
+    <text x="-33" y="3" fill="#64748b" font-size="9" font-weight="700" text-anchor="middle">◀</text>
+    <text x="33" y="3" fill="#64748b" font-size="9" font-weight="700" text-anchor="middle">▶</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- RIGHT BOTTOM: 38 kHz IR BLASTER CIRCUIT (D2 + VBUS 5V + GND)          -->
+  <!-- ===================================================================== -->
+  <g filter="url(#shadow)">
+    <rect x="945" y="630" width="425" height="235" rx="12" fill="#ffffff" stroke="#f97316" stroke-width="2"/>
+    <rect x="945" y="630" width="425" height="34" rx="10" fill="#ea580c"/>
+    <text x="965" y="652" fill="#ffffff" font-size="14" font-weight="700">38 kHz IR Blaster (Power, Home, Vol, Mute, Media)</text>
+  </g>
+
+  <!-- Wire from D2 (812,595) to 1k resistor -->
+  <path d="M 819 595 L 885 595 L 885 760 L 985 760" fill="none" stroke="#f97316" stroke-width="2.5"/>
+  <!-- 1 kOhm Resistor -->
+  <rect x="985" y="749" width="66" height="22" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="1018" y="764" fill="#92400e" font-size="11" font-weight="700" text-anchor="middle">1 kΩ</text>
+  <line x1="1051" y1="760" x2="1120" y2="760" stroke="#f97316" stroke-width="2.5"/>
+
+  <!-- NPN Transistor (2N2222 / 2N3904) -->
+  <circle cx="1155" cy="760" r="32" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <line x1="1142" y1="742" x2="1142" y2="778" stroke="#0f172a" stroke-width="3"/>
+  <line x1="1120" y1="760" x2="1142" y2="760" stroke="#0f172a" stroke-width="2.5"/>
+  <line x1="1142" y1="750" x2="1170" y2="732" stroke="#0f172a" stroke-width="2.5"/>
+  <line x1="1170" y1="732" x2="1170" y2="710" stroke="#0f172a" stroke-width="2.5"/>
+  <line x1="1142" y1="770" x2="1170" y2="788" stroke="#0f172a" stroke-width="2.5"/>
+  <polygon points="1168,787 1158,785 1163,777" fill="#0f172a"/>
+  <line x1="1170" y1="788" x2="1170" y2="830" stroke="#1e293b" stroke-width="2.5"/>
+
+  <text x="1116" y="752" fill="#64748b" font-size="11" font-weight="700" text-anchor="end">B</text>
+  <text x="1180" y="732" fill="#64748b" font-size="11" font-weight="700">C</text>
+  <text x="1180" y="794" fill="#64748b" font-size="11" font-weight="700">E</text>
+  <text x="1200" y="758" fill="#0f172a" font-size="12" font-weight="700">2N2222 / 2N3904</text>
+  <text x="1200" y="774" fill="#64748b" font-size="11">NPN Transistor</text>
+
+  <!-- VBUS (5V) rail from Left VBUS (548,633) underneath board to IR circuit -->
+  <path d="M 541 633 L 505 633 L 505 842 L 855 842 L 855 695 L 985 695" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="962" y="688" fill="#dc2626" font-size="11" font-weight="700">VBUS (5V)</text>
+
+  <!-- 68-100 Ohm Resistor -->
+  <rect x="985" y="684" width="76" height="22" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="1023" y="699" fill="#991b1b" font-size="11" font-weight="700" text-anchor="middle">68–100 Ω</text>
+  <line x1="1061" y1="695" x2="1105" y2="695" stroke="#dc2626" stroke-width="2.5"/>
+
+  <!-- IR LED symbol -->
+  <polygon points="1105,682 1105,708 1132,695" fill="#fb923c" stroke="#c2410c" stroke-width="2"/>
+  <line x1="1132" y1="682" x2="1132" y2="708" stroke="#c2410c" stroke-width="2.5"/>
+  <line x1="1132" y1="695" x2="1170" y2="695" stroke="#0f172a" stroke-width="2.5"/>
+  <line x1="1170" y1="695" x2="1170" y2="710" stroke="#0f172a" stroke-width="2.5"/>
+  <path d="M 1114 677 L 1124 669 M 1124 677 L 1134 669" stroke="#ea580c" stroke-width="1.8"/>
+  <text x="1186" y="693" fill="#c2410c" font-size="12" font-weight="700">940 nm IR LED</text>
+  <text x="1186" y="708" fill="#64748b" font-size="10">(+) Long leg left · (-) Flat/short right</text>
+
+  <!-- Emitter to Right GND bus -->
+  <path d="M 1170 830 L 925 830 L 925 633" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+  <text x="1180" y="834" fill="#1e293b" font-size="11" font-weight="700">GND</text>
+
+  <!-- ===================================================================== -->
+  <!-- LEFT SIDE: OPTIONAL MODE SWITCH (A0) & ROTARY ENCODER (A1, A3, A6)    -->
+  <!-- ===================================================================== -->
+
+  <!-- Optional Mode Toggle Switch Box -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="210" width="380" height="145" rx="12" fill="#ffffff" stroke="#a855f7" stroke-width="2" stroke-dasharray="6,4"/>
+    <rect x="40" y="210" width="380" height="34" rx="10" fill="#7e22ce"/>
+    <text x="60" y="232" fill="#ffffff" font-size="14" font-weight="700">Optional: Mode Toggle Switch (SPST)</text>
+  </g>
+  <path d="M 541 329 L 470 329 L 470 280 L 400 280" fill="none" stroke="#9333ea" stroke-width="2.5"/>
+  <path d="M 400 320 L 445 320 L 445 709 L 541 709" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+  <circle cx="445" cy="709" r="4" fill="#1e293b"/>
+
+  <circle cx="385" cy="280" r="6" fill="#f3e8ff" stroke="#7e22ce" stroke-width="2"/>
+  <circle cx="385" cy="320" r="6" fill="#e2e8f0" stroke="#1e293b" stroke-width="2"/>
+  <line x1="385" y1="280" x2="362" y2="305" stroke="#0f172a" stroke-width="3"/>
+  <text x="60" y="275" fill="#0f172a" font-size="12" font-weight="700">Signal → A0 (GPIO 1)</text>
+  <text x="60" y="295" fill="#475569" font-size="11">• Switch Open  = Mode A (TV Nav)</text>
+  <text x="60" y="313" fill="#475569" font-size="11">• Switch Closed (GND) = Mode B (Media/IR)</text>
+  <text x="60" y="335" fill="#7e22ce" font-size="11" font-weight="600">Set ENABLE_MODE_SWITCH 1 in config.h</text>
+
+  <!-- Optional Rotary Encoder Box -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="385" width="380" height="225" rx="12" fill="#ffffff" stroke="#06b6d4" stroke-width="2" stroke-dasharray="6,4"/>
+    <rect x="40" y="385" width="380" height="34" rx="10" fill="#0891b2"/>
+    <text x="60" y="407" fill="#ffffff" font-size="14" font-weight="700">Optional: Rotary Encoder (EC11 / KY-040)</text>
+  </g>
+
+  <g fill="none" stroke-width="2.5">
+    <path d="M 541 367 L 495 367 L 495 452 L 400 452" stroke="#0891b2"/>
+    <path d="M 541 443 L 480 443 L 480 487 L 400 487" stroke="#06b6d4"/>
+    <path d="M 541 557 L 465 557 L 465 522 L 400 522" stroke="#0e7490"/>
+    <path d="M 400 557 L 445 557" stroke="#1e293b"/>
+    <circle cx="445" cy="557" r="4" fill="#1e293b"/>
+  </g>
+
+  <g font-size="12">
+    <text x="392" y="456" fill="#0e7490" font-weight="700" text-anchor="end">CLK (A) ← A1</text>
+    <text x="392" y="491" fill="#0e7490" font-weight="700" text-anchor="end">DT (B) ← A3</text>
+    <text x="392" y="526" fill="#0e7490" font-weight="700" text-anchor="end">SW (Click) ← A6</text>
+    <text x="392" y="561" fill="#0f172a" font-weight="700" text-anchor="end">GND ← GND</text>
+  </g>
+  <g transform="translate(135, 495)">
+    <circle cx="0" cy="0" r="36" fill="#ecfeff" stroke="#0891b2" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="24" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+    <line x1="0" y1="0" x2="14" y2="-14" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+    <text x="0" y="54" fill="#475569" font-size="11" font-weight="600" text-anchor="middle">Vol ± / FF·REW</text>
+    <text x="0" y="69" fill="#475569" font-size="10" text-anchor="middle">Click: Mute / Play</text>
+  </g>
+  <text x="60" y="596" fill="#0891b2" font-size="11" font-weight="600">Set ENABLE_ENCODER 1 in config.h (skips A2, A4/A5 I2C free)</text>
+
+  <!-- ===================================================================== -->
+  <!-- LEFT BOTTOM: POWER & GROUND DISTRIBUTION SUMMARY                      -->
+  <!-- ===================================================================== -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="645" width="380" height="220" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <rect x="40" y="645" width="380" height="34" rx="10" fill="#334155"/>
+    <text x="60" y="667" fill="#ffffff" font-size="14" font-weight="700">Wire Color Key &amp; Power Notes</text>
+  </g>
+  <g font-size="12">
+    <line x1="60" y1="704" x2="96" y2="704" stroke="#2563eb" stroke-width="4"/><text x="108" y="708" fill="#0f172a">Arcade Buttons 1–6 (D7–D12, INPUT_PULLUP)</text>
+    <line x1="60" y1="730" x2="96" y2="730" stroke="#10b981" stroke-width="4"/><text x="108" y="734" fill="#0f172a">5-Pin Joystick (D3–D6, INPUT_PULLUP)</text>
+    <line x1="60" y1="756" x2="96" y2="756" stroke="#f97316" stroke-width="4"/><text x="108" y="760" fill="#0f172a">IR Blaster Signal (D2 → 1 kΩ → NPN Base)</text>
+    <line x1="60" y1="782" x2="96" y2="782" stroke="#9333ea" stroke-width="4"/><text x="108" y="786" fill="#0f172a">Optional Mode Switch (A0) &amp; Encoder (A1, A3, A6)</text>
+    <line x1="60" y1="808" x2="96" y2="808" stroke="#dc2626" stroke-width="4"/><text x="108" y="812" fill="#991b1b" font-weight="700">VBUS (+5V from USB-C) → IR LED &amp; opt. Button LEDs</text>
+    <line x1="60" y1="834" x2="96" y2="834" stroke="#1e293b" stroke-width="4"/><text x="108" y="838" fill="#0f172a" font-weight="700">GND → Tie all Grounds together (both Nano GNDs)</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="700" y="948" fill="#64748b" font-size="12" text-anchor="middle">JoyMote · All inputs use internal pull-ups (active LOW when pressed) · Unused pins D0/RX, D1/TX, A2, A4/SDA, A5/SCL, A7 remain free</text>
+</svg>
