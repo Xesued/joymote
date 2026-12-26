@@ -35,12 +35,12 @@ JOY_MOUNT_X, JOY_MOUNT_Y = 84.0, 40.0
 JOY_SCREW_D = 4.4
 
 BTN_COORDS = [
-    (122.0, 84.0),  # BTN 1 (Enter/OK)
-    (156.0, 90.0),  # BTN 2 (Back)
-    (190.0, 86.0),  # BTN 3 (Home)
-    (119.0, 48.0),  # BTN 4 (Pause)
-    (153.0, 54.0),  # BTN 5 (Power)
-    (187.0, 50.0),  # BTN 6 (Mute)
+    (122.0, 84.0),  # BTN 1 (OK / hold Play-Pause)
+    (156.0, 90.0),  # BTN 2 (Volume Up)
+    (190.0, 86.0),  # BTN 3 (Samsung Mode LED / 2s Power)
+    (119.0, 48.0),  # BTN 4 (Back / hold Home)
+    (153.0, 54.0),  # BTN 5 (Volume Down)
+    (187.0, 50.0),  # BTN 6 (Insignia Mode LED / 2s Power)
 ]
 
 ENC_CX, ENC_CY = 192.0, 117.0

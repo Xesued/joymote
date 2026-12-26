@@ -33,12 +33,12 @@ joy_screw_d = 4.4;   // M4 clearance holes
 
 // 6 Arcade Buttons (ergonomic slight-arc 2x3 layout, clear of joystick plate)
 btn_coords = [
-  [122, 84], // BTN 1 (Enter/OK)
-  [156, 90], // BTN 2 (Back)
-  [190, 86], // BTN 3 (Home)
-  [119, 48], // BTN 4 (Pause)
-  [153, 54], // BTN 5 (Power)
-  [187, 50]  // BTN 6 (Mute)
+  [122, 84], // BTN 1 (OK / hold Play-Pause)
+  [156, 90], // BTN 2 (Volume Up)
+  [190, 86], // BTN 3 (Samsung Mode LED / 2s Power)
+  [119, 48], // BTN 4 (Back / hold Home)
+  [153, 54], // BTN 5 (Volume Down)
+  [187, 50]  // BTN 6 (Insignia Mode LED / 2s Power)
 ];
 
 // Rotary Encoder (EC11 / KY-040) — upper-right volume knob
